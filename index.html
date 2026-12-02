@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sowrov Hossain | SEO Expert &amp; Lead Generation Specialist</title>
+<meta name="description" content="Sowrov Hossain helps small businesses show up on Google, get more visitors, and turn them into real customers — with honest SEO and lead generation.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #111; background: #fff; line-height: 1.6; }
+  a { text-decoration: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header { background: #0e0e0e; position: sticky; top: 0; z-index: 10; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; max-width: 1100px; margin: 0 auto; }
+  .logo { color: #fff; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+  .logo span { color: #d7ff3e; }
+  .nav-links { display: flex; gap: 28px; align-items: center; }
+  .nav-links a { color: #ddd; font-size: 15px; }
+  .nav-links a:hover { color: #d7ff3e; }
+  .btn { display: inline-block; background: #d7ff3e; color: #0e0e0e; font-weight: 700; padding: 12px 26px; border-radius: 999px; font-size: 15px; }
+  .btn:hover { background: #c8f52e; }
+  .btn-dark { background: #0e0e0e; color: #fff; }
+  .btn-dark:hover { background: #222; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { border-color: #d7ff3e; color: #d7ff3e; }
+
+  /* Hero */
+  .hero { background: #0e0e0e; color: #fff; padding: 90px 0 100px; text-align: center; border-radius: 0 0 32px 32px; }
+  .hero .tag { display: inline-block; background: #1f1f1f; border: 1px solid #333; color: #d7ff3e; padding: 8px 18px; border-radius: 999px; font-size: 14px; margin-bottom: 24px; }
+  .hero h1 { font-size: 52px; line-height: 1.1; letter-spacing: -1px; max-width: 760px; margin: 0 auto 20px; }
+  .hero h1 em { color: #d7ff3e; font-style: normal; }
+  .hero p { color: #bbb; font-size: 18px; max-width: 640px; margin: 0 auto 32px; }
+  .hero .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .hero .mini { margin-top: 40px; color: #888; font-size: 14px; letter-spacing: 1px; }
+
+  /* Sections */
+  section { padding: 80px 0; }
+  .section-head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+  .section-head .kicker { color: #6b8e00; font-weight: 700; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+  .section-head h2 { font-size: 36px; letter-spacing: -0.5px; margin: 10px 0 12px; }
+  .section-head p { color: #555; font-size: 17px; }
+
+  /* Services */
+  .services { background: #faf7f0; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .card { background: #fff; border-radius: 20px; padding: 28px 24px; border: 1px solid #eee; }
+  .card:hover { border-color: #d7ff3e; box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+  .card .num { width: 44px; height: 44px; border-radius: 12px; background: #d7ff3e; color: #0e0e0e; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 16px; }
+  .card h3 { font-size: 19px; margin-bottom: 8px; }
+  .card p { color: #555; font-size: 15px; }
+
+  /* About */
+  .about-inner { display: flex; gap: 48px; align-items: center; }
+  .about-text { flex: 1; }
+  .about-text h2 { font-size: 36px; letter-spacing: -0.5px; margin-bottom: 16px; }
+  .about-text p { color: #444; font-size: 17px; margin-bottom: 14px; }
+  .about-text p strong { color: #111; }
+  .about-badge { flex: 0 0 260px; background: #0e0e0e; color: #fff; border-radius: 24px; padding: 36px 28px; text-align: center; }
+  .about-badge .big { font-size: 44px; font-weight: 800; color: #d7ff3e; line-height: 1; }
+  .about-badge p { color: #bbb; margin-top: 10px; font-size: 15px; }
+
+  /* How it works */
+  .steps { background: #faf7f0; }
+  .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .step { background: #fff; border-radius: 20px; padding: 32px 26px; border: 1px solid #eee; text-align: center; }
+  .step .step-num { font-size: 52px; font-weight: 800; color: #d7ff3e; line-height: 1; -webkit-text-stroke: 1px #0e0e0e; }
+  .step h3 { font-size: 20px; margin: 14px 0 8px; }
+  .step p { color: #555; font-size: 15px; }
+
+  /* Coming soon */
+  .soon-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .soon { border: 2px dashed #ccc; border-radius: 20px; padding: 36px 28px; text-align: center; background: #fff; }
+  .soon .pill { display: inline-block; background: #0e0e0e; color: #d7ff3e; font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px; letter-spacing: 1px; }
+  .soon h3 { font-size: 21px; margin-bottom: 8px; }
+  .soon p { color: #555; font-size: 15px; }
+
+  /* Contact */
+  .contact { background: #0e0e0e; color: #fff; text-align: center; border-radius: 32px 32px 0 0; }
+  .contact h2 { font-size: 38px; letter-spacing: -0.5px; margin-bottom: 14px; }
+  .contact h2 em { color: #d7ff3e; font-style: normal; }
+  .contact p { color: #bbb; font-size: 17px; max-width: 560px; margin: 0 auto 32px; }
+  .contact .links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .contact .links a { display: inline-block; background: #1f1f1f; border: 1px solid #333; color: #fff; padding: 12px 24px; border-radius: 999px; font-weight: 600; font-size: 15px; }
+  .contact .links a:hover { border-color: #d7ff3e; color: #d7ff3e; }
+  .contact .links a.primary { background: #d7ff3e; color: #0e0e0e; border-color: #d7ff3e; }
+  .contact .links a.primary:hover { background: #c8f52e; color: #0e0e0e; }
+
+  /* Footer */
+  footer { background: #0e0e0e; color: #888; padding: 28px 0; border-top: 1px solid #222; }
+  .foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; max-width: 1100px; margin: 0 auto; padding: 0 20px; font-size: 14px; }
+  .foot a { color: #bbb; margin-left: 18px; }
+  .foot a:hover { color: #d7ff3e; }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 38px; }
+    .about-inner { flex-direction: column; }
+    .about-badge { flex: none; width: 100%; }
+    .steps-grid { grid-template-columns: 1fr; }
+    .soon-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 520px) {
+    .grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 32px; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#">Sowrov<span>.</span></a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="tag">SEO Expert &amp; Lead Generation Specialist</div>
+    <h1>SEO That Turns <em>Traffic Into Customers</em></h1>
+    <p>I help small businesses show up on Google, get more visitors, and turn those visitors into real customers. No tricks. Just clear, honest work that grows your business.</p>
+    <div class="actions">
+      <a class="btn" href="#contact">Get in Touch</a>
+      <a class="btn btn-outline" href="#services">See My Services</a>
+    </div>
+    <div class="mini">ON-PAGE SEO &nbsp;•&nbsp; OFF-PAGE SEO &nbsp;•&nbsp; TECHNICAL SEO &nbsp;•&nbsp; LOCAL SEO &nbsp;•&nbsp; LEAD GENERATION</div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What I Do</div>
+      <h2>Services that help your business grow</h2>
+      <p>Everything a small business needs to be found on Google — explained in simple words, done step by step.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Deep SEO Analysis</h3>
+        <p>I look at your whole website and find what is holding it back — then I tell you exactly what to fix, in simple words.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Technical Site Audit</h3>
+        <p>I check the behind-the-scenes problems — slow pages, broken links, and errors that stop Google from ranking you.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Keyword Research</h3>
+        <p>I find the words your customers actually type on Google, so your website shows up for the right searches.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h3>Backlink Building</h3>
+        <p>I help your website earn links from good, trusted websites, so Google sees you as a business worth ranking.</p>
+      </div>
+      <div class="card">
+        <div class="num">05</div>
+        <h3>Content Optimization</h3>
+        <p>I improve your pages and posts so they are easy to read, answer real questions, and rank better on Google.</p>
+      </div>
+      <div class="card">
+        <div class="num">06</div>
+        <h3>Rank Tracking</h3>
+        <p>I keep an eye on where your website stands on Google, and I show you the progress in plain numbers.</p>
+      </div>
+      <div class="card">
+        <div class="num">07</div>
+        <h3>Local SEO</h3>
+        <p>I help nearby customers find you on Google Maps and local search — perfect for shops and local services.</p>
+      </div>
+      <div class="card">
+        <div class="num">08</div>
+        <h3>Lead Generation</h3>
+        <p>I find real business leads for you — names, emails, and phone numbers — so you can reach new customers every week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>Hi, I'm Sowrov Hossain</h2>
+        <p>I'm a digital marketing specialist from Bangladesh. I work on <strong>SEO — on-page, off-page, technical, and local</strong> — and I help businesses find new customers with <strong>lead generation</strong>.</p>
+        <p>I keep things simple: I check your website, fix what is wrong, and show you the result. No big words, no fake promises. Just steady work that moves your business forward.</p>
+        <p>If you want more visitors, more calls, and more customers from Google — let's talk.</p>
+      </div>
+      <div class="about-badge">
+        <div class="big">SEO + Leads</div>
+        <p>One person, one goal — your business growing on Google.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">How It Works</div>
+      <h2>Simple steps, clear results</h2>
+      <p>No confusion. You always know what I am doing and why.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Check your website</h3>
+        <p>I look at your site, your keywords, and your competition, and find what needs fixing.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Fix the problems</h3>
+        <p>I fix the errors, improve your pages, and build your presence step by step.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Grow your traffic</h3>
+        <p>More people find you on Google, visit your website, and become your customers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Coming Soon</div>
+      <h2>More useful things are on the way</h2>
+    </div>
+    <div class="soon-grid">
+      <div class="soon">
+        <div class="pill">COMING SOON</div>
+        <h3>Free SEO Audit Tool</h3>
+        <p>Check your website's SEO health in one click — coming soon.</p>
+      </div>
+      <div class="soon">
+        <div class="pill">COMING SOON</div>
+        <h3>Pricing Plans</h3>
+        <p>Simple plans for every business size — coming soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's grow <em>your business</em></h2>
+    <p>Tell me about your website, and I will tell you honestly what I can do for you.</p>
+    <div class="links">
+      <a class="primary" href="mailto:dmsowrov.info@gmail.com">Email Me</a>
+      <a href="https://wa.me/8801949899793" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.fiverr.com/sowrovhossain11" target="_blank" rel="noopener">Fiverr</a>
+      <a href="https://www.linkedin.com/in/md-sowrov-hossain-730861315" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot">
+    <div>© 2026 Sowrov Hossain. All rights reserved.</div>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
